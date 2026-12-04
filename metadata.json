@@ -1,0 +1,6 @@
+{
+  "name": "Sahabat Qurani",
+  "description": "Islamic Quran Learning Game for Kids - Bermain, Belajar, dan Menghafal Al-Qur'an",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
